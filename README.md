@@ -1,5 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
+| **Name:** |Aravind Kumar.P | **Reg. No.:** |26018890 |
+|---|---|---|---|
+| **Date:** | | **Batch / Section:** |260DJ102 |
 
 
 
